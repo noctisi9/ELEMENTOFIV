@@ -1,0 +1,33 @@
+name: iptracker_client
+description: IPTracker silent background client
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Background execution
+  flutter_background_service: ^5.0.5
+  flutter_background_service_android: ^6.2.2
+  # Boot on startup
+  receive_sharing_intent: ^1.8.0
+  # HTTP
+  http: ^1.2.0
+  # Device info for unique name
+  device_info_plus: ^10.1.0
+  # Network info
+  network_info_plus: ^5.0.1
+  # Persistent storage
+  shared_preferences: ^2.2.3
+  # Hide launcher icon (Android)
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
